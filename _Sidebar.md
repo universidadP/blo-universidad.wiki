@@ -1,2 +1,1 @@
-contacto 
-blog
+Este es el contacto
